@@ -53,6 +53,7 @@ public class ResearchService {
 
     private String extractTextFromResponse(String response) {
         try {
+
             GeminiResponse geminiResponse = objectMapper.readValue(response, GeminiResponse.class);
             if (geminiResponse.getCandidates() != null && !geminiResponse.getCandidates().isEmpty()) {
                 GeminiResponse.Candidate firstCandidate = geminiResponse.getCandidates().get(0);
