@@ -9,7 +9,8 @@ import org.springframework.web.reactive.function.client.WebClient;
 import java.util.Map;
 
 @Service
-public class ResearchService {
+public class ResearchService
+{
     @Value("${gemini.api.url}")
     private String geminiApiUrl;
 
